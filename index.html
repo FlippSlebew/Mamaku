@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selamat Hari Ibu</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Lora:ital@0;1&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--krem:#f4ebda;--kertas:#fbf6ea;--pink:#d8a7a1;--sage:#8c9c7c;--coklat:#4b3427}
+*{box-sizing:border-box;margin:0;padding:0}
+body{color:var(--coklat);font:17px/1.85 Lora,Georgia,serif;overflow-x:hidden;background:var(--krem) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .15 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+body.tutup{overflow:hidden}
+main{position:relative;overflow:hidden;padding:0 26px}
+.isi{position:relative;z-index:1;max-width:700px;margin:auto}
+.bunga{position:absolute;pointer-events:none;z-index:0;overflow:visible;transform-origin:var(--o,50% 50%);animation:goyang 9s ease-in-out infinite alternate}
+@keyframes goyang{from{rotate:-1.6deg}to{rotate:1.8deg}}
+
+header{padding:170px 0 56px}
+.untuk,.kecil{font:600 1.5rem/1.3 Caveat,cursive}
+.untuk{transform:rotate(-3deg)}
+h1{font:400 clamp(3.4rem,15vw,6.4rem)/1.1 Parisienne,cursive;margin:8px 0 0}
+h1 span{display:block;padding-left:.9em}
+.coret{display:block;width:min(260px,70%);margin-left:22%;fill:none;stroke:#b97f7a;stroke-width:2.5;stroke-linecap:round}
+
+.surat{position:relative;background:var(--kertas) repeating-linear-gradient(transparent 0 31px,#4b34271c 31px 32px);padding:40px 24px 32px;transform:rotate(-.7deg);box-shadow:2px 5px 14px #4b342730;line-height:32px}
+.surat p{margin-bottom:32px;white-space:pre-line}
+.surat .ttd{font:600 1.7rem/32px Caveat,cursive;text-align:right;margin:0}
+.selotip{position:absolute;width:92px;height:27px;background:#c9b98fa6;top:-13px;left:50%;margin-left:-46px;rotate:-4deg;clip-path:polygon(0 8%,100% 0,95% 30%,100% 55%,96% 100%,3% 92%,6% 60%,0 40%)}
+
+h2{font:400 2.6rem/1.3 Parisienne,cursive;margin:80px 0 34px 6px}
+.galeri{display:flex;flex-direction:column;gap:42px}
+figure{position:relative;width:86%;max-width:320px;background:#fffdf7;padding:10px;box-shadow:3px 6px 14px #4b342738;rotate:var(--r)}
+figure:nth-child(even){align-self:flex-end}
+.foto{aspect-ratio:4/5;background:#e6dcc8;display:grid;place-items:center;text-align:center;overflow:hidden;font:500 1.25rem/1.4 Caveat,cursive;padding:0}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+figure:nth-child(3n) .selotip{left:18%;rotate:-28deg;background:#d8a7a1b3}
+figure:nth-child(3n+2) .selotip{left:80%;rotate:24deg;background:#8c9c7ca6}
+
+.penutup{margin-top:90px;padding:0 0 170px}
+.penutup h2{margin:0 0 14px}
+.penutup p{max-width:30em}
+.penutup .nama{font:400 2.4rem/1.3 Parisienne,cursive;text-align:right;margin-top:30px;padding-right:12px}
+
+#sampul{position:fixed;inset:0;z-index:10;background:inherit;background-color:var(--krem);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;transition:opacity .7s,visibility .7s}
+#tombol-lagu{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:5;font:600 1.25rem Caveat,cursive;color:var(--coklat);background:var(--kertas);border:1.5px dashed var(--coklat);padding:4px 16px;rotate:-2deg;cursor:pointer}
+#tombol-lagu[hidden],#sampul[hidden]{display:none}
+#sampul.hilang{opacity:0;visibility:hidden}
+#amplop{position:relative;width:min(290px,80vw);aspect-ratio:3/2;border:0;background:#c48e88;cursor:pointer;rotate:-3deg;perspective:800px;box-shadow:4px 10px 22px #4b342745;font:inherit;color:inherit}
+#amplop:focus-visible{outline:3px dashed var(--coklat);outline-offset:8px}
+#amplop>*{position:absolute;inset:0;display:block}
+.lembar{inset:10px 14px!important;background:var(--kertas);font:400 2rem/1 Parisienne,cursive;padding-top:20px;text-align:center;transition:transform .8s .6s;z-index:1}
+.saku{background:var(--pink);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2}
+.tutupan{background:#cf9a94;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .6s,z-index 0s .3s;z-index:3}
+.segel{inset:auto!important;left:calc(50% - 25px)!important;top:calc(60% - 30px)!important;width:50px;height:50px;border-radius:48% 52% 45% 55%;background:var(--sage);border:3px double var(--kertas);z-index:4;transition:opacity .3s}
+.buka .tutupan{transform:rotateX(180deg);z-index:0}
+.buka .lembar{transform:translateY(-62%)}
+.buka .segel{opacity:0}
+
+@media(min-width:680px){
+ main{padding:0 60px}
+ .surat{padding:44px 48px 32px}
+ .galeri{display:grid;grid-template-columns:1fr 1fr 1fr;gap:44px 26px}
+ figure{width:100%}
+ figure:nth-child(3n+2){margin-top:38px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="sampul" hidden>
+  <button id="amplop" aria-label="Buka amplop">
+    <span class="lembar">Untuk <span data-isi="ibu"></span></span>
+    <span class="saku"></span>
+    <span class="tutupan"></span>
+    <span class="segel"></span>
+  </button>
+  <p class="kecil">Ketuk amplopnya</p>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="cat" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence baseFrequency=".045" numOctaves="3" seed="7"/>
+    <feDisplacementMap in="SourceGraphic" scale="9"/>
+  </filter>
+</svg>
+
+<button id="tombol-lagu" hidden>Jeda lagu</button>
+
+<main>
+<div class="isi">
+  <header>
+    <p class="untuk">Untuk <span data-isi="ibu"></span>, dari <span data-isi="pengirim"></span></p>
+    <h1 tabindex="-1">Selamat <span>Hari Ibu</span></h1>
+    <svg class="coret" viewBox="0 0 260 24" aria-hidden="true"><path d="M4 15C60 6 130 4 214 10c22 2 40 6 20 8-30 2-70-2-96-6"/></svg>
+  </header>
+
+  <section class="surat">
+    <i class="selotip"></i>
+    <p><span data-isi="ibu"></span>,</p>
+    <p data-isi="surat"></p>
+    <p class="ttd" data-isi="pengirim"></p>
+  </section>
+
+  <h2>Album Mama</h2>
+  <div class="galeri" id="galeri"></div>
+
+  <section class="penutup">
+    <h2>Doaku</h2>
+    <p>Semoga <span data-isi="ibu"></span> sehat, panjang umur, dan hatinya tenang. Semoga kita masih sering makan bareng dan mengobrol sampai lupa waktu.</p>
+    <p class="nama" data-isi="pengirim"></p>
+  </section>
+</div>
+</main>
+
+<script>
+// ===== UBAH BAGIAN INI =====
+const data = {
+  ibu: "Mamaku",
+  pengirim: "Anakmu Bintang",
+  surat: "Selamat Hari Ibu, Ma. Semakin dewasa aku, semakin sadar kalau semua yang Mama lakukan selama ini, mendengarkan cerita yang kadang nggak masuk akal, sampai menahan lelah tanpa pernah minta panggung nggak pernah bisa kubalas dengan angka apa pun.\n\nTerima kasih sudah selalu percaya kepadaku bahkan saat aku sendiri ragu, dan terima kasih sudah jadi rumah paling aman untuk pulang.\n\nMaaf kalau selama ini aku lebih sering merepotkan atau lupa bilang sayang, semoga kelak aku bisa jadi alasan di balik senyum Mama setiap hari."
+};
+// ===========================
+
+document.querySelectorAll("[data-isi]").forEach(e => e.textContent = data[e.dataset.isi]);
+
+const miring = [-3, 2.5, -1.5];
+miring.forEach((r, i) => {
+  const f = document.createElement("figure");
+  f.style.setProperty("--r", r + "deg");
+  f.innerHTML = `<i class="selotip"></i><div class="foto"><img src="foto${i + 1}.jpg" alt="Foto kenangan ${i + 1}"></div>`;
+  const img = f.querySelector("img");
+  img.onerror = () => img.remove();
+  document.getElementById("galeri").append(f);
+});
+
+// Bunga cat air
+const kelopak = r => `M0 0C${-r*.9} ${-r*.35} ${-r*.75} ${-r*1.2} ${-r*.15} ${-r}Q0 ${-r*.85} ${r*.2} ${-r*1.03}C${r*.8} ${-r*1.1} ${r*.9} ${-r*.35} 0 0Z`;
+const lingkar = (n, r, warna, awal) => Array.from({length:n}, (_, i) =>
+  `<path d="${kelopak(r)}" fill="${warna}" fill-opacity=".62" transform="rotate(${awal + i*360/n + (i%2)*9})"/>`).join("");
+const jenis = {
+  mawar: lingkar(5,40,"#dcaaa3",0) + lingkar(5,29,"#cc8d89",38) + lingkar(4,19,"#b97472",12) +
+    `<path d="M-6 2C-8-9 9-10 8 1S-4 9-3 1s7-5 6 0" fill="none" stroke="#8f4f50" stroke-width="1.6" opacity=".7"/>`,
+  peony: lingkar(9,44,"#ecc9c0",0) + lingkar(8,33,"#e2aea8",22) + lingkar(6,22,"#d69590",8) +
+    [[-5,-3],[4,-5],[6,4],[-3,6],[0,0]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="#b58a45"/>`).join(""),
+  daun: `<path d="M0 0C16-24 48-22 68 0C46 21 18 20 0 0Z" fill="#8c9c7c" fill-opacity=".72"/><path d="M2 0Q30-5 60 0" fill="none" stroke="#5f7052" stroke-width="1.2"/>`
+};
+// [jenis, x, y, skala, putaran]
+function rangkaian(gaya, isi) {
+  const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  s.setAttribute("viewBox", "0 0 200 200");
+  s.setAttribute("class", "bunga");
+  s.setAttribute("aria-hidden", "true");
+  s.style.cssText = gaya;
+  s.innerHTML = `<g filter="url(#cat)">` + isi.map(([j,x,y,k,p]) =>
+    `<g transform="translate(${x} ${y}) rotate(${p}) scale(${k})">${jenis[j]}</g>`).join("") + `</g>`;
+  document.querySelector("main").prepend(s);
+}
+rangkaian("width:250px;top:-45px;left:-70px;--o:20% 20%", [
+  ["daun",90,60,1.4,-12],["daun",70,95,1.3,48],["daun",100,40,1,-45],["peony",70,65,1.25,0],["mawar",140,45,.7,20],["mawar",45,135,.6,-30]]);
+rangkaian("width:140px;top:25px;right:-45px;animation-delay:-4s", [
+  ["daun",90,100,1.2,155],["daun",105,105,.9,100],["mawar",120,85,1,15]]);
+rangkaian("width:110px;top:36%;left:-62px;animation-delay:-2s", [
+  ["daun",100,90,1.4,-55],["daun",100,110,1.2,40],["mawar",85,100,1.1,40]]);
+rangkaian("width:120px;top:63%;right:-66px;animation-delay:-6s", [
+  ["daun",100,100,1.5,210],["daun",100,100,1.1,130],["peony",115,95,.95,30]]);
+rangkaian("width:230px;bottom:-55px;right:-60px;--o:80% 80%;animation-delay:-3s", [
+  ["daun",120,140,1.4,185],["daun",135,115,1.3,245],["daun",140,150,1,140],["mawar",135,130,1.35,-10],["peony",75,160,.65,0],["mawar",170,75,.55,25]]);
+
+// Lagu: memakai lagu.mp3 jika ada, kalau tidak ada memakai melodi kotak musik
+const lagu = new Audio("lagu.mp3");
+lagu.loop = true;
+const tombol = document.getElementById("tombol-lagu");
+const melodi = [[72,1],[69,1],[65,1],[67,2],[69,1],[70,1],[69,1],[67,1],[65,3],[69,1],[72,1],[77,1],[76,2],[74,1],[72,1],[70,1],[67,1],[65,3]];
+let ctx, jeda, urutan = 0, aktif = false, kotakMusik = false;
+function nada() {
+  const [n, d] = melodi[urutan++ % melodi.length];
+  const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = "triangle";
+  o.frequency.value = 440 * 2 ** ((n - 69) / 12);
+  g.gain.setValueAtTime(.001, t);
+  g.gain.exponentialRampToValueAtTime(.2, t + .02);
+  g.gain.exponentialRampToValueAtTime(.001, t + 1.4);
+  o.connect(g).connect(ctx.destination);
+  o.start(t);
+  o.stop(t + 1.5);
+  jeda = setTimeout(nada, d * 480);
+}
+function aturLagu(nyala) {
+  aktif = nyala;
+  tombol.textContent = nyala ? "Jeda lagu" : "Putar lagu";
+  clearTimeout(jeda);
+  if (!nyala) return lagu.pause();
+  ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+  ctx.resume();
+  if (kotakMusik) return nada();
+  lagu.play().catch(e => {
+    if (!aktif || e.name === "AbortError") return;
+    if (e.name === "NotAllowedError") return aturLagu(false);
+    kotakMusik = true;
+    clearTimeout(jeda);
+    nada();
+  });
+}
+tombol.onclick = () => aturLagu(!aktif);
+
+// Amplop
+const sampul = document.getElementById("sampul");
+const amplop = document.getElementById("amplop");
+sampul.hidden = false;
+document.body.classList.add("tutup");
+amplop.onclick = () => {
+  amplop.onclick = null;
+  amplop.classList.add("buka");
+  tombol.hidden = false;
+  aturLagu(true);
+  setTimeout(() => {
+    sampul.classList.add("hilang");
+    document.body.classList.remove("tutup");
+    scrollTo(0, 0);
+    document.querySelector("h1").focus({preventScroll:true});
+  }, 1700);
+};
+</script>
+</body>
+</html>
